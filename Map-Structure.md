@@ -1,4 +1,5 @@
 # Song
+**usually song.ogg**
 ## Meaning
 Before starting a map we mappers usually choose a song. It can be anything you want.  
 The song formats will be OGG and WAV.  
@@ -7,6 +8,7 @@ Try to find the best quality of the song you want to map.
 This file will also determine the length of the map and cannot be changed anywhere else.
 
 # Info
+**always info.dat**
 ## Meaning
 This file includes all the info beat saber needs to know for handling your map like song's name, song's author, mapper(s), base BPM, difficulty files, mod requirements and suggestions and more.  
 This file is called info.dat and cannot be changed to something else. keep in mind that this file is a JSON file with a different name and should be treated as a JSON file.  
