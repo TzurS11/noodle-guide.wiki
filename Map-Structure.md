@@ -3,9 +3,12 @@
 ## Meaning
 Before starting a map we mappers usually choose a song. It can be anything you want.  
 The song formats will be OGG and WAV.  
-It is recommended to use OGG (lossy audio format) compared to WAV (lossless audio format) as your file format since you won't get far with the 15MB limit on Beat Saver.  
-Try to find the best quality of the song you want to map.  
-This file will also determine the length of the map and cannot be changed anywhere else.
+This file will also determine the length of the map and cannot be changed anywhere else.  
+
+## Notes
+* It is recommended to use OGG (lossy audio format) compared to WAV (lossless audio format) as your file format since you won't get far with the 15MB limit on Beat Saver.  
+* Try to find the best quality of the song you want to map.  
+
 
 # Info
 **always info.dat**
