@@ -30,4 +30,4 @@ Any error even the smallest one in the file will cause the map to not load in th
 
 ## Notes
 * Always info.dat
-* Errors(invalid json) will cause the map not to load inside beat saver.
+* Errors(invalid json) will cause the map not to load inside beat saber.
